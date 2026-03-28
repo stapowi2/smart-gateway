@@ -1,0 +1,9 @@
+smart-gateway
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+*.log
+.env
